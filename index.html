@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eifora - The Future of Global Interaction</title>
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #0b0f19;
+    color: #f3f4f6;
+    line-height: 1.6;
+    padding-bottom: 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    background: rgba(11, 15, 25, 0.8);
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.brand {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #a855f7, #3b82f6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.btn-login {
+    background: transparent;
+    color: #9ca3af;
+    border: 1px solid #374151;
+}
+
+.btn-register {
+    background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.25);
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 24px 60px 24px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 16px;
+    letter-spacing: -1px;
+    color: #ffffff;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #9ca3af;
+    max-width: 600px;
+    margin: 0 auto 32px auto;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 60px;
+}
+
+@media (min-width: 768px) {
+    .features-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.card {
+    background: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 16px;
+    padding: 28px;
+    transition: border-color 0.2s ease;
+}
+
+.card:hover {
+    border-color: #374151;
+}
+
+.card-icon {
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
+.card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #9ca3af;
+    line-height: 1.6;
+}
+
+footer {
+    margin-top: 80px;
+    text-align: center;
+    padding: 40px 24px 20px 24px;
+    border-top: 1px solid #1f2937;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    color: #9ca3af;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #8b5cf6;
+}
+
+/* ... existing code above ... */
+
+.copyright {
+    font-size: 12px;
+    color: #4b5563;
+}
+
+/* --- PASTE THE NEW CODE HERE --- */
+.slideshow-container {
+    max-width: 800px;
+    position: relative;
+    margin: 40px auto;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #1f2937;
+}
+.mySlides { display: none; }
+.fade { animation: fadeEffect 1.5s; }
+@keyframes fadeEffect { from {opacity: .4} to {opacity: 1} }
+
+@media (max-width: 480px) {
+    .card {
+        padding: 20px; /* Reduces padding slightly on very small phones */
+    }
+    .hero h1 {
+        font-size: 32px; /* Makes the title fit better on smaller screens */
+    }
+}
+.footer-links a {
+    margin: 0 10px; /* This adds a little space between each link */
+}
+</style> <!-- This is where your style tag ends -->
+</head>
+
+<body>
+
+<nav>
+    <div class="brand">Eifora 🌐</div>
+    <div class="auth-buttons">
+        <a href="auth.html" class="btn btn-login">Login</a>
+        <a href="agree.html" class="btn btn-register">Register</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>The Future of Global Social Interaction</h1>
+    <p>Combine real-time communication, rich media sharing, and immersive tools into a secure ecosystem built for everyone, anywhere.</p>
+    <a href="agree.html" class="btn btn-register" style="padding: 14px 28px; font-size: 16px;">Get Started Now</a>
+</div>
+
+<div class="slideshow-container">
+    <div class="mySlides fade"><img src="images/Eifora_ The Future of Global Interaction(1)_page-0001.jpg" style="width:100%"></div>
+    <div class="mySlides fade"><img src="images/Eifora_ The Future of Global Interaction(1)_page-0002.jpg" style="width:100%"></div>
+    <div class="mySlides fade"><img src="images/Eifora_ The Future of Global Interaction(1)_page-0005.jpg" style="width:100%"></div>
+    <div class="mySlides fade"><img src="images/Eifora_ The Future of Global Interaction(1)_page-0011.jpg" style="width:100%"></div>
+    <div class="mySlides fade"><img src="images/Eifora_ The Future of Global Interaction(1)_page-0003.jpg" style="width:100%"></div>
+    <div class="mySlides fade"><img src="images/Eifora_ The Future of Global Interaction(1)_page-0012.jpg" style="width:100%"></div>
+</div>
+
+<div class="container" style="padding: 0 20px; margin-bottom: 40px;">
+<div id="formContainer" style="background: #1a1f2e; border: 1px solid #374151; padding: 24px; border-radius: 24px; width: 100%; max-width: 600px; margin: 0 auto;">
+    
+    <form id="waitlistForm" action="https://formspree.io/f/mnjyarow" method="POST">
+        <input type="hidden" name="_next" value="thankyou.html" />
+        
+        <h3 style="color: #ffffff; margin-bottom: 8px;">Claim Your Spot</h3>
+        <p style="color: #9ca3af; font-size: 13px; margin-bottom: 20px;">
+            Join the Eifora Alpha waitlist and <strong>earn 100 Eifora Coins</strong>.
+        </p>
+        
+        <select name="feature" required style="width: 100%; padding: 12px; border-radius: 12px; background: #0b0f19; color: #9ca3af; border: 1px solid #374151; margin-bottom: 12px;">
+            <option value="Live Streaming">Live Streaming</option>
+            <option value="AI Assistant">AI Assistant</option>
+            <option value="Boutique Economy">Boutique Economy</option>
+        </select>
+        
+        <input type="email" name="email" placeholder="name@email.com" required 
+            style="width: 100%; padding: 12px; border-radius: 12px; border: none; background: #0b0f19; color: white; margin-bottom: 12px; border: 1px solid #374151;">
+        
+        <button type="button" id="submitBtn" onclick="submitForm()"
+            style="width: 100%; padding: 12px; border-radius: 12px; border: none; background: linear-gradient(135deg, #8b5cf6, #3b82f6); color: white; font-weight: bold; cursor: pointer;">
+            Join Priority List
+        </button>
+    </form>
+</div>
+</form>
+</form>
+
+    <!-- Success Message -->
+    <div id="thankYouMessage" style="display: none; text-align: center; padding: 20px;">
+        <h3 style="color: #ffffff;">Welcome to the Future!</h3>
+        <p style="color: #9ca3af;">You've been added to the Alpha list. We'll be in touch soon.</p>
+    </div>
+
+    <!-- Error Message -->
+    <p id="errorMessage" style="display: none; color: #ef4444; text-align: center; margin-top: 10px;">Oops! Something went wrong. Please try again.</p>
+</div>
+</div>
+</div>
+
+<div class="container">
+    <div class="features-grid">
+        <div class="card" style="grid-column: 1 / -1; border: 1px solid #a855f7;">
+            <div class="card-icon">🌐</div>
+            <h3>Why Eifora? Because Connection Should Be Beautiful.</h3>
+            <p>At Eifora, we believe a chat app should do more than just send "Hello." It should help you connect with new people and reward your loyalty. We built this platform to bridge the gap between private messaging and global social media, ensuring every interaction feels fast, secure, and uniquely yours with our Signature Lavender experience.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🎬</div>
+            <h3>Premium Live Streaming</h3>
+            <p>Experience high-definition video feeds with zero latency. Express your talent to a global audience or follow creative professionals in real time.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">💬</div>
+            <h3>Advanced Messaging</h3>
+            <p>Stay seamlessly connected via rich-media chat interfaces. Send high-quality voice notes, clean document files, and structural direct communications.</p>
+        </div>
+
+        <div class="card" style="border: 1px solid #a855f7; background: linear-gradient(180deg, #111827 0%, #1e1b4b 100%);">
+            <div class="card-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                    <circle cx="12" cy="12" r="2" fill="#a855f7"/>
+                    <path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>
+                </svg>
+            </div>
+            <h3>Integrated AI Assistant</h3>
+            <p>Experience a sophisticated, on-device intelligence companion built directly into the local application framework, ensuring absolute privacy.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🛍️</div>
+            <h3>Eifora Boutique Economy</h3>
+            <p>Engage with native in-app currency designed safely for ecosystem enhancements, digital collectibles, and profile custom layers.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🌍</div>
+            <h3>Global Discovery</h3>
+            <p>Connect instantly with friends worldwide. Search by username or phone number to build your network anywhere on the planet.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">✨</div>
+            <h3>Eifora Infinite Stream</h3>
+            <p>Your immersive home for creativity. Post, discover, and share your vision in a high-definition space designed for the next generation.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🔥</div>
+            <h3>Lavender Streaks</h3>
+            <p>Keep the flame alive. Track your daily engagement and maintain your connection with a signature Lavender glow that rewards your loyalty.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🎨</div>
+            <h3>Premium Customization</h3>
+            <p>Make it yours. Personalize your entire experience with exclusive Lavender backgrounds and custom-designed keyboards.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">💎</div>
+            <h3>Loyalty Rewards</h3>
+            <p>Stay active and earn. Our gamified system awards Lavender Coins for your daily participation, unlocking in-app enhancements.</p>
+        </div>
+    </div>
+</div>
+<footer>
+    <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms & Conditions</a>
+        <a href="guidelines.html">Community Guidelines</a>
+        <a href="mailto:hello.eifora@gmail.com">Contact Support</a>
+    </div>
+    <p class="copyright">© 2026 Eifora. Engineered for global connectivity.</p>
+</footer>
+
+<div id="modernModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); backdrop-filter: blur(8px); z-index: 1000; align-items: center; justify-content: center;">
+    <div style="background: #1a1f2e; padding: 30px; border-radius: 20px; border: 1px solid #374151; text-align: center; max-width: 400px; width: 90%; box-shadow: 0 10px 25px rgba(0,0,0,0.5);">
+        <h3 id="modalTitle" style="color: #ffffff; margin-bottom: 10px;"> 🎉 Success! 🎉✨</h3>
+        <p id="modalText" style="color: #9ca3af; margin-bottom: 20px;">Successfully joined Eifora! We promise to get back to you.</p>
+        <button onclick="closeModal()" style="padding: 10px 20px; border-radius: 8px; border: none; background: linear-gradient(135deg, #8b5cf6, #3b82f6); color: white; font-weight: bold; cursor: pointer;">
+            Got it
+        </button>
+    </div>
+</div>
+
+<script>
+    // 1. Slideshow Logic
+    let slideIndex = 0;
+    function showSlides() {
+        let slides = document.getElementsByClassName("mySlides");
+        for (let i = 0; i < slides.length; i++) { slides[i].style.display = "none"; }
+        slideIndex++;
+        if (slideIndex > slides.length) { slideIndex = 1 }
+        slides[slideIndex-1].style.display = "block";
+        setTimeout(showSlides, 5000); 
+    }
+    showSlides();
+
+// 2. Waitlist Submission Logic (Optimistic UI - Instant Feedback)
+    async function submitForm() {
+        const form = document.getElementById('waitlistForm');
+        if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+        }
+
+        const btn = document.getElementById('submitBtn');
+        const modal = document.getElementById('modernModal');
+        
+        btn.innerText = 'Sending...';
+        btn.disabled = true;
+
+        const formData = new FormData(form);
+        
+        // Fire request to the background silently
+        fetch(form.action, {
+            method: 'POST',
+            body: formData,
+            headers: { 'Accept': 'application/json' }
+        });
+
+        // Show the modal after a crisp 1.2 seconds, resetting the button interface
+        setTimeout(() => {
+            modal.style.display = "flex";
+            btn.disabled = false;
+            btn.innerText = 'Join Priority List';
+        }, 1200);
+    }
+
+    // 3. Modal Close Logic (Triggers the redirect immediately upon user interaction)
+    function closeModal() {
+        document.getElementById('modernModal').style.display = "none";
+        // Force the browser to jump straight to the thank you page instantly
+        window.location.assign("thankyou.html");
+    }
+</script>
+</body>
+</html>
